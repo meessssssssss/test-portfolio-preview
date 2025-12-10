@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oussama Boubkari - Fiscaal Recht Student & Betrouwbare Professional</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', Arial, sans-serif;
+            line-height: 1.5;
+            color: #333;
+            background: #f5f5f5;
+            font-size: 14px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 10px;
+        }
+        
+        .cv-container {
+            display: flex;
+            width: 210mm;
+            min-height: 297mm;
+            background: white;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            border-radius: 8px;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .sidebar {
+            width: 30%;
+            background: linear-gradient(to bottom, #4a9bc5 0%, #6ec1e4 100%);
+            padding: 8mm 5mm;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        /* SVG Patroon Achtergrond */
+        .sidebar::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="52" height="51" viewBox="0 0 52 51"><path style="stroke:none;fill-rule:nonzero;fill:rgb(100%,100%,100%);fill-opacity:0.1;" d="M 38.222656 0.832031 C 42.597656 0.832031 46.972656 0.832031 51.347656 0.835938 C 51.347656 1.8125 51.339844 2.792969 51.351562 3.773438 C 50.238281 3.820312 49.101562 3.941406 48.078125 4.40625 C 47.042969 4.867188 46.171875 5.710938 45.722656 6.753906 C 40.40625 19.179688 35.089844 31.601562 29.773438 44.027344 C 29.683594 44.230469 29.609375 44.441406 29.503906 44.640625 C 27.597656 44.617188 25.695312 44.636719 23.792969 44.628906 C 22.953125 42.972656 22.128906 41.308594 21.28125 39.652344 C 20.3125 42.238281 19.335938 44.816406 18.363281 47.402344 C 24.640625 47.402344 30.917969 47.402344 37.191406 47.402344 C 38.34375 47.417969 39.527344 47.371094 40.601562 46.921875 C 42.386719 46.210938 43.808594 44.832031 44.96875 43.339844 C 46.363281 41.527344 47.425781 39.488281 48.371094 37.417969 C 49.429688 37.410156 50.488281 37.421875 51.546875 37.421875 C 49.539062 41.683594 47.519531 45.941406 45.492188 50.195312 C 31.03125 50.195312 16.570312 50.195312 2.105469 50.195312 C 2.457031 49.28125 2.792969 48.359375 3.171875 47.457031 C 3.195312 47.363281 3.308594 47.386719 3.382812 47.378906 C 5.1875 47.363281 7.003906 47.292969 8.777344 46.921875 C 9.699219 46.707031 10.652344 46.417969 11.363281 45.765625 C 11.738281 45.410156 11.851562 44.890625 11.976562 44.410156 C 13.6875 39.871094 15.394531 35.332031 17.105469 30.789062 C 13.492188 23.144531 9.867188 15.5 6.253906 7.855469 C 5.964844 7.1875 5.578125 6.523438 4.976562 6.085938 C 3.722656 5.15625 2.097656 5.039062 0.59375 4.980469 C 0.59375 3.882812 0.59375 2.789062 0.59375 1.691406 C 5.671875 1.691406 10.75 1.691406 15.828125 1.691406 C 15.828125 2.789062 15.828125 3.882812 15.824219 4.980469 C 15.164062 5.023438 14.460938 5.011719 13.863281 5.335938 C 13.566406 5.476562 13.390625 5.828125 13.46875 6.144531 C 13.5625 6.667969 13.976562 7.042969 14.1875 7.515625 C 16.332031 12.101562 18.476562 16.691406 20.628906 21.277344 C 21.703125 18.285156 22.78125 15.292969 23.863281 12.300781 C 24.023438 11.882812 24.078125 11.402344 23.898438 10.984375 C 23.757812 10.65625 23.433594 10.453125 23.113281 10.3125 C 22.496094 10.058594 21.816406 10.0625 21.160156 10.015625 C 21.496094 9.089844 21.832031 8.167969 22.179688 7.246094 C 22.257812 7.195312 22.371094 7.234375 22.464844 7.222656 C 27.617188 7.226562 32.769531 7.222656 37.921875 7.222656 C 37.566406 8.152344 37.210938 9.082031 36.859375 10.011719 C 35.617188 10.070312 34.339844 10.101562 33.175781 10.582031 C 32.640625 10.804688 32.136719 11.144531 31.820312 11.632812 C 31.601562 11.992188 31.464844 12.394531 31.320312 12.785156 C 29.167969 18.621094 26.996094 24.445312 24.867188 30.285156 C 26.046875 32.933594 27.273438 35.558594 28.476562 38.195312 C 32.84375 27.949219 37.210938 17.703125 41.582031 7.457031 C 41.878906 6.84375 42.355469 6.28125 42.394531 5.570312 C 42.429688 5.015625 42.015625 4.539062 41.539062 4.3125 C 40.503906 3.835938 39.339844 3.8125 38.222656 3.773438 C 38.222656 2.792969 38.222656 1.8125 38.222656 0.832031 Z M 38.222656 0.832031 "/></svg>');
+            background-repeat: repeat;
+            /* Grootte 64px met goede spacing */
+            background-size: 64px 64px;
+            opacity: 0.25;
+            z-index: 1;
+        }
+        
+        .main-content {
+            width: 70%;
+            padding: 8mm 6mm;
+        }
+        
+        .profile-picture {
+            width: 35mm;
+            height: 35mm;
+            border-radius: 50%;
+            margin: 0 auto 4mm;
+            overflow: hidden;
+            border: 2px solid rgba(255,255,255,0.3);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            background-color: #e6f4ff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .profile-picture i {
+            font-size: 18mm;
+            color: #2a7cab;
+        }
+        
+        h1 {
+            font-size: 7mm;
+            color: white;
+            margin-bottom: 1mm;
+            font-weight: 700;
+            text-align: center;
+            line-height: 1.2;
+            position: relative;
+            z-index: 2;
+        }
+        
+        h2 {
+            font-size: 5mm;
+            color: #2a7cab;
+            margin: 4mm 0 2mm 0;
+            padding-bottom: 1mm;
+            border-bottom: 0.5mm solid #2a7cab;
+            font-weight: 600;
+        }
+        
+        .sidebar h2 {
+            color: white;
+            border-bottom: 0.5mm solid rgba(255,255,255,0.3);
+            margin-top: 5mm;
+            font-size: 4.5mm;
+            position: relative;
+            z-index: 2;
+        }
+        
+        h3 {
+            font-size: 4mm;
+            color: #333;
+            margin-bottom: 1mm;
+            font-weight: 600;
+        }
+        
+        .subtitle {
+            font-size: 4mm;
+            color: rgba(255,255,255,0.95);
+            margin-bottom: 4mm;
+            font-weight: 500;
+            text-align: center;
+            position: relative;
+            z-index: 2;
+        }
+        
+        p {
+            margin-bottom: 2mm;
+            text-align: justify;
+            font-size: 3.2mm;
+            line-height: 1.4;
+        }
+        
+        ul {
+            padding-left: 5mm;
+            margin-bottom: 2mm;
+        }
+        
+        li {
+            margin-bottom: 1mm;
+            font-size: 3.2mm;
+            line-height: 1.4;
+        }
+        
+        .highlight {
+            background: linear-gradient(120deg, rgba(74, 155, 197, 0.3) 0%, rgba(74, 155, 197, 0.3) 100%);
+            background-repeat: no-repeat;
+            background-size: 100% 65%;
+            background-position: 0 55%;
+            padding: 0 0.3mm;
+            margin: 0 -0.3mm;
+            border-radius: 1mm;
+            font-weight: 500;
+            box-decoration-break: clone;
+            -webkit-box-decoration-break: clone;
+        }
+        
+        .contact-info {
+            margin-bottom: 5mm;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .contact-item {
+            margin-bottom: 2mm;
+            font-size: 3.2mm;
+            display: flex;
+            align-items: center;
+        }
+        
+        .contact-item i {
+            width: 4mm;
+            margin-right: 2mm;
+            text-align: center;
+        }
+        
+        .contact-link {
+            color: white;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+        }
+        
+        .skill-category {
+            margin-bottom: 4mm;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .skill-item {
+            margin-bottom: 1.5mm;
+            font-size: 3.2mm;
+            display: flex;
+            align-items: center;
+        }
+        
+        .skill-item i {
+            width: 4mm;
+            margin-right: 2mm;
+            text-align: center;
+            color: rgba(255,255,255,0.9);
+        }
+        
+        .job {
+            margin-bottom: 4mm;
+            page-break-inside: avoid;
+            padding: 2.5mm;
+            border-radius: 2mm;
+            background: #f0f9ff;
+        }
+        
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 1mm;
+        }
+        
+        .job-title {
+            font-weight: 600;
+            color: #333;
+            font-size: 3.5mm;
+        }
+        
+        .job-date {
+            color: #2a7cab;
+            font-size: 3mm;
+            font-weight: 500;
+        }
+        
+        .job-company {
+            font-style: italic;
+            color: #666;
+            margin-bottom: 1.5mm;
+            font-size: 3.2mm;
+        }
+        
+        .education {
+            margin-bottom: 4mm;
+            page-break-inside: avoid;
+            padding: 2.5mm;
+            border-radius: 2mm;
+            background: #f0f9ff;
+        }
+        
+        .education-title {
+            font-weight: 600;
+            margin-bottom: 1mm;
+            color: #2a7cab;
+            font-size: 3.5mm;
+        }
+        
+        .action-buttons {
+            display: flex;
+            gap: 3mm;
+            margin: 4mm 0;
+        }
+        
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2mm 3mm;
+            background: #2a7cab;
+            color: white;
+            text-decoration: none;
+            border-radius: 1mm;
+            font-weight: 500;
+            font-size: 3mm;
+            transition: all 0.3s ease;
+            flex: 1;
+        }
+        
+        .btn:hover {
+            background: #4a9bc5;
+            transform: translateY(-1mm);
+            box-shadow: 0 2mm 3mm rgba(42, 124, 171, 0.3);
+        }
+        
+        .btn i {
+            margin-right: 1mm;
+        }
+        
+        .section-spacer {
+            margin-bottom: 3mm;
+        }
+        
+        .compact-list {
+            padding-left: 4mm;
+        }
+        
+        .compact-list li {
+            margin-bottom: 0.8mm;
+        }
+        
+        .value-item {
+            margin-bottom: 2.5mm;
+            padding: 2mm;
+            border-left: 1.5mm solid #4a9bc5;
+            background: #f9fdff;
+        }
+        
+        @media print {
+			body {
+				background: white !important;
+				margin: 0 !important;
+				padding: 0 !important;
+				width: 210mm !important;
+				height: auto !important;
+				min-height: 297mm !important;
+				display: block !important;
+			}
+			
+			.cv-container {
+				box-shadow: none !important;
+				width: 210mm !important;
+				min-height: 297mm !important;
+				height: auto !important;
+				border-radius: 0 !important;
+				display: flex !important;
+				page-break-after: avoid !important;
+				page-break-before: avoid !important;
+				overflow: visible !important;
+			}
+			
+			.sidebar {
+				-webkit-print-color-adjust: exact !important;
+				print-color-adjust: exact !important;
+				color-adjust: exact !important;
+				page-break-inside: avoid !important;
+				break-inside: avoid !important;
+				height: auto !important;
+				min-height: 297mm !important;
+			}
+			
+			.sidebar::before {
+				display: none !important;
+			}
+			
+			.main-content {
+				page-break-inside: avoid !important;
+				break-inside: avoid !important;
+				overflow: visible !important;
+				height: auto !important;
+				min-height: 297mm !important;
+			}
+			
+			.btn, .action-buttons {
+				display: none !important;
+			}
+			
+			.job, .education, .skill-category {
+				page-break-inside: avoid !important;
+				break-inside: avoid !important;
+			}
+			
+			h2 {
+				page-break-after: avoid !important;
+				break-after: avoid !important;
+			}
+			
+			.content-wrapper {
+				height: auto !important;
+				overflow: visible !important;
+			}
+			
+			@page {
+				size: A4;
+				margin: 0;
+			}
+			
+			.no-break {
+				page-break-inside: avoid !important;
+				break-inside: avoid !important;
+			}
+			
+			.main-content {
+				padding: 7mm 5mm !important;
+			}
+			
+			.sidebar {
+				padding: 7mm 4mm !important;
+			}
+			
+			h2 {
+				margin: 3mm 0 1.5mm 0 !important;
+			}
+			
+			.section-spacer {
+				margin-bottom: 2mm !important;
+			}
+			
+			.job, .education {
+				margin-bottom: 2.5mm !important;
+				padding: 2mm !important;
+			}
+			
+			.cv-container, .sidebar, .main-content {
+				height: auto !important;
+				max-height: none !important;
+			}
+		}
+        
+        @media screen and (max-width: 230mm) {
+            body {
+                padding: 5mm;
+            }
+            
+            .cv-container {
+                transform: scale(0.95);
+            }
+        }
+        
+        .content-wrapper {
+            flex: 1;
+        }
+
+        .page-break-avoid {
+            page-break-inside: avoid;
+            break-inside: avoid;
+        }
+
+        .no-break {
+            page-break-inside: avoid;
+        }
+        
+        .value-icon {
+            width: 5mm;
+            height: 5mm;
+            background-color: #4a9bc5;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 2mm;
+            color: white;
+            font-size: 2.5mm;
+        }
+        
+        .priority-skill {
+            background-color: #e6f4ff;
+            border-radius: 1mm;
+            padding: 1mm 2mm;
+            margin: 0.5mm 0;
+            display: inline-block;
+            font-weight: 500;
+            font-size: 3mm;
+        }
+        
+        .qualities-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2mm;
+            margin: 3mm 0;
+        }
+        
+        .sidebar-content {
+            flex: 1;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .taxi-pass {
+            background-color: rgba(255,255,255,0.1);
+            border-radius: 2mm;
+            padding: 2mm;
+            margin-top: 2mm;
+            border-left: 2mm solid #ffcc00;
+        }
+        
+        .taxi-pass i {
+            color: #ffcc00;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="cv-container">
+        <!-- Linkerkolom - Sidebar -->
+        <div class="sidebar">
+            <div class="sidebar-content">
+                <div class="profile-picture">
+                    <i class="fas fa-user-graduate"></i>
+                </div>
+                
+                <h1>Oussama Boubkari</h1>
+                <div class="subtitle">Fiscaal Recht Student & Betrouwbare Professional</div>
+                
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i> Den Haag/Leiden, Nederland
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i> oussamaboubkari2006@gmail.com
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i> +31 6 14295550
+                    </div>
+                </div>
+                
+                <h2>Professionele Vaardigheden</h2>
+                <div class="skill-category no-break">
+                    <div class="skill-item"><i class="fas fa-users"></i> Teamleiderschap</div>
+                    <div class="skill-item"><i class="fas fa-comments"></i> Communicatie</div>
+                    <div class="skill-item"><i class="fas fa-tasks"></i> Organisatie</div>
+                    <div class="skill-item"><i class="fas fa-chart-line"></i> Resultaatgerichtheid</div>
+                    <div class="skill-item"><i class="fas fa-lightbulb"></i> Probleemoplossend</div>
+                    <div class="skill-item"><i class="fas fa-clock"></i> Tijdmanagement</div>
+                </div>
+                
+                <h2>Praktische Vaardigheden</h2>
+                <div class="skill-category no-break">
+                    <div class="skill-item"><i class="fas fa-road"></i> Ervaren bestuurder</div>
+                    <div class="skill-item"><i class="fas fa-shield-alt"></i> Veilig rijgedrag</div>
+                    <div class="skill-item"><i class="fas fa-map-signs"></i> Uitstekende navigatie</div>
+                    <div class="skill-item"><i class="fas fa-handshake"></i> Klantgerichtheid</div>
+                    <div class="skill-item"><i class="fas fa-car"></i> Rijbewijs B (2022)</div>
+                    <div class="skill-item"><i class="fas fa-user-tie"></i> Professionele presentatie</div>
+                </div>
+                
+                <h2>Certificaten & Vergunningen</h2>
+                <div class="skill-category no-break">
+                    <div class="skill-item">
+                        <i class="fas fa-id-card"></i>
+                        <div>
+                            <strong>Rijbewijs B</strong><br>
+                            In bezit sinds 2022
+                        </div>
+                    </div>
+                    <div class="taxi-pass">
+                        <div class="skill-item">
+                            <i class="fas fa-taxi"></i>
+                            <div>
+                                <strong>Taxipas</strong><br>
+                                In bezit - Geldig voor taxivervoer
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fas fa-award"></i>
+                        <div>
+                            <strong>Schone rijstijl</strong><br>
+                            Geen verkeersovertredingen
+                        </div>
+                    </div>
+                </div>
+                
+                <h2>Talenkennis</h2>
+                <div class="skill-category no-break">
+                    <div class="skill-item"><i class="fas fa-check"></i> <strong>Nederlands:</strong> Vloeiend</div>
+                    <div class="skill-item"><i class="fas fa-check"></i> <strong>Engels:</strong> Vloeiend</div>
+                    <div class="skill-item"><i class="fas fa-check"></i> <strong>Frans:</strong> Goed</div>
+                    <div class="skill-item"><i class="fas fa-check"></i> <strong>Arabisch:</strong> Basis</div>
+                </div>
+                
+                <h2>Opleiding</h2>
+                <div class="skill-category no-break">
+                    <div class="skill-item">
+                        <i class="fas fa-university"></i>
+                        <div>
+                            <strong>Fiscaal Recht (Bachelor)</strong><br>
+                            Universiteit Leiden | 2025 – heden
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fas fa-school"></i>
+                        <div>
+                            <strong>VWO (Economie & Maatschappij)</strong><br>
+                            Hofstad Lyceum | 2018 – 2025
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Rechterkolom - Hoofdinhoud -->
+        <div class="main-content">
+            <div class="content-wrapper">
+                <h2>Mijn Profiel</h2>
+                <p><span class="highlight">Ambitieuze Fiscaal Recht student</span> aan de Universiteit Leiden met bewezen leiderschapskwaliteiten en een sterke werkethiek. Ik combineer academische discipline met praktische ervaring in dynamische werkomgevingen, waar ik heb geleerd effectief te communiceren, te organiseren en problemen op te lossen onder druk.</p>
+                
+                <p>Mijn ervaring als teamleider en autobezorger heeft mij waardevolle praktijkervaring opgeleverd in <span class="highlight">klantgerichtheid, verantwoordelijkheid en betrouwbaarheid</span>. Ik ben op zoek naar een uitdagende bijbaan of stage waar ik mijn vaardigheden verder kan ontwikkelen en waardevol kan bijdragen aan een professioneel team.</p>
+                
+                <div class="section-spacer"></div>
+                
+                <h2>Mijn Sterke Punten</h2>
+                <div class="qualities-grid">
+                    <div class="value-item no-break">
+                        <div><span class="value-icon"><i class="fas fa-bullseye"></i></span><strong>Resultaatgericht:</strong> Focus op het behalen van doelen en het leveren van kwaliteit in elke functie.</div>
+                    </div>
+                    <div class="value-item no-break">
+                        <div><span class="value-icon"><i class="fas fa-hands-helping"></i></span><strong>Samenwerking:</strong> Ervaren in teamwork en effectieve communicatie voor betere uitkomsten.</div>
+                    </div>
+                    <div class="value-item no-break">
+                        <div><span class="value-icon"><i class="fas fa-shield-alt"></i></span><strong>Betrouwbaarheid:</strong> Altijd punctueel, verantwoordelijk en met oog voor veiligheid en kwaliteit.</div>
+                    </div>
+                    <div class="value-item no-break">
+                        <div><span class="value-icon"><i class="fas fa-rocket"></i></span><strong>Leergierigheid:</strong> Ambitieus en gericht op continue ontwikkeling en professionele groei.</div>
+                    </div>
+                </div>
+                
+                <div class="action-buttons">
+                    <a href="mailto:oussama.boubkari2006@gmail.com" class="btn">
+                        <i class="fas fa-envelope"></i> E-mail Sturen
+                    </a>
+                    <a href="tel:+31614295550" class="btn">
+                        <i class="fas fa-phone"></i> Bellen
+                    </a>
+                </div>
+                
+                <div class="section-spacer"></div>
+                
+                <h2>Werkervaring</h2>
+                
+                <div class="job no-break">
+                    <div class="job-header">
+                        <div class="job-title">Teamleider</div>
+                        <div class="job-date">2023 – 2025</div>
+                    </div>
+                    <div class="job-company">"QuickServe Haven" - Afhaalrestaurant, Den Haag</div>
+                    <ul class="compact-list">
+                        <li>Leidinggeven aan een team van <span class="highlight">8 medewerkers</span> in een dynamische horeca-omgeving</li>
+                        <li>Verantwoordelijk voor <span class="highlight">dagelijkse operaties, planning en kwaliteitscontrole</span></li>
+                        <li>Optimaliseren van workflows waardoor <span class="highlight">klanttevredenheid met 20% steeg</span></li>
+                        <li>Oplossen van operationele problemen en conflicten onder druk</li>
+                        <li>Trainen van nieuwe medewerkers en begeleiden van hun ontwikkeling</li>
+                    </ul>
+                </div>
+                
+                <div class="job no-break">
+                    <div class="job-header">
+                        <div class="job-title">Auto Express Bezorger</div>
+                        <div class="job-date">2022 – 2023</div>
+                    </div>
+                    <div class="job-company">"CityRide Express" - Autobezorgservice, Regio Haaglanden</div>
+                    <ul class="compact-list">
+                        <li>Verantwoordelijk voor het <span class="highlight">veilig en tijdig bezorgen</span> van voertuigen bij klanten</li>
+                        <li>Uitgebreide kennis van <span class="highlight">wegennet Den Haag en omgeving</span></li>
+                        <li>Professionele klantinteractie en <span class="highlight">oplossen van logistieke uitdagingen</span></li>
+                        <li>Zelfstandig werken met <span class="highlight">hoge mate van verantwoordelijkheid</span> en betrouwbaarheid</li>
+                        <li>Omgaan met diverse verkeerssituaties en tijdsdruk</li>
+                    </ul>
+                </div>
+                
+                <div class="section-spacer"></div>
+                
+                <h2>Opleiding & Toekomstvisie</h2>
+                
+                <div class="education no-break">
+                    <div class="education-title">Fiscaal Recht (Bachelor)</div>
+                    <div class="job-date">2025 – heden</div>
+                    <p>Universiteit Leiden - Focus op belastingrecht, ondernemingsrecht en fiscale economie. Mijn studie ontwikkelt mijn <span class="highlight">analytisch vermogen, betrouwbaarheid en discipline</span> - kwaliteiten die ik in elke functie toepas.</p>
+                </div>
+                
+                <div class="education no-break">
+                    <div class="education-title">VWO (Economie & Maatschappij Profiel)</div>
+                    <div class="job-date">2018 – 2025</div>
+                    <p>Hofstad Lyceum, Den Haag - Afgerond met vakkenpakket inclusief Economie, Management & Organisatie, Wiskunde A, en Geschiedenis. Hier ontwikkelde ik mijn <span class="highlight">onderzoeksvaardigheden en academisch schrijven</span>.</p>
+                </div>
+                
+                <div class="section-spacer"></div>
+                
+                <h2>Mijn Waarde als Medewerker</h2>
+                <p>Ik breng een unieke combinatie van vaardigheden mee die mij waardevol maken voor diverse functies:</p>
+                <ul class="compact-list">
+                    <li><span class="highlight">Leiderschapservaring</span> uit mijn teamleiderschap: ik werk goed samen en kan verantwoordelijkheid nemen</li>
+                    <li><span class="highlight">Praktische rijervaring</span> als autobezorger: uitgebreide kennis van de regio en veilig rijgedrag</li>
+                    <li><span class="highlight">Academische discipline</span> uit mijn studie: punctueel, betrouwbaar en analytisch sterk</li>
+                    <li><span class="highlight">Meertaligheid</span>: effectieve communicatie met diverse doelgroepen</li>
+                    <li><span class="highlight">Taxipas in bezit</span>: direct inzetbaar voor taxivervoer en andere chauffeursfuncties</li>
+                    <li><span class="highlight">Flexibiliteit</span>: beschikbaar voor diverse diensten, waaronder avond- en weekendwerk</li>
+                </ul>
+                
+                <p>Ik ben op zoek naar een uitdagende <span class="highlight">bijbaan, stage of parttime functie</span> waar ik kan groeien en waardevol kan bijdragen. Mijn doel is om praktijkervaring op te doen die aansluit bij mijn studie en persoonlijke ontwikkeling.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
